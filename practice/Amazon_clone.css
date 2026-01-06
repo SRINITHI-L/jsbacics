@@ -1,0 +1,51 @@
+*{
+    margin:0;
+    padding:0;
+}
+.main{
+    background-color: #333;
+    display:flex;
+    height:10vh;
+    gap:70px;
+    color:white;
+    align-items: center;
+    font-size: large;
+    cursor: pointer;
+}
+.Logo{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: larger;
+    font-style: italic;
+    margin-left: 2px;
+}
+.search{
+    border:2px solid black;
+    border-radius: 5px;
+    width:250px;
+    height: 30px;
+}
+.d2{
+    padding:12px 20px;
+    background-color: black;
+}
+.list{
+    list-style: none;
+    display: flex;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    align-items: center;
+    justify-content: space-between;
+}
+.Fc{
+    font-style: italic;
+}
+.list li:hover{
+    cursor: pointer;
+    transform: scale(1.05);
+    transition: 0.2s;
+}
+.d3{
+    background-color:rgba(11, 11, 11, 0.89);
+}
+    

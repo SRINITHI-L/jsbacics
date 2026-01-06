@@ -1,0 +1,56 @@
+.preview-section {
+    width: 80%;
+    margin: 60px auto;
+    text-align: center;
+}
+
+.small-title {
+    color: #e0b300;
+    font-size: 14px;
+}
+
+.big-title {
+    font-size: 32px;
+    margin-bottom: 40px;
+}
+
+.preview-container {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+}
+
+/* LEFT BOX */
+.chapters-box {
+    width: 250px;
+    padding: 20px;
+    border-radius: 15px;
+    border: 2px solid #ffdfd3;
+    background: #f9f9f9;
+}
+
+.chapters-box p {
+    background: #e9f5ff;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 10px;
+}
+
+.chapters-box .heading {
+    background: white;
+    border: 2px solid #d1e8ff;
+    font-weight: bold;
+}
+
+/* RIGHT CONTENT */
+.content-box {
+    width: 400px;
+    text-align: left;
+}
+
+.highlight {
+    background: #bdeeff;
+    padding: 12px;
+    margin: 20px 0;
+    border-radius: 10px;
+}
